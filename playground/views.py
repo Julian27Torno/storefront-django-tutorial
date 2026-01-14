@@ -6,4 +6,4 @@ from django.http import HttpResponse
 # we can send emails here
 
 def say_hello(request):
-    return HttpResponse('Hello World')
+    return render(request, 'hello.html', {'name': 'Julian'})
